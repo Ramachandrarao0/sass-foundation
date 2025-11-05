@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="te">
+
+<head>
+
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>SASS ఫౌండేషన్ & ట్రస్ట్</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+
+</head>
+
+<body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top p-0" style="background-color: #1111113b;">
+        <div class="container p-0">
+
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <img class="navbar-logo" style="height: 60px;" src="./src/imgs/fondation-logo.png" alt="SASS">
+            </a>
+
+            <!-- Toggle -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Menu -->
+            <div class="collapse navbar-collapse justify-content-center" id="mainNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link active" href="#home">హోమ్</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">ప్రాజెక్టులు</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">మా గురించి</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#donate">దానం చేయండి</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">సంప్రదించండి</a></li>
+                </ul>
+            </div>
+            <div id="translate_element" class="ms-lg-3 me-2">
+                <a href="index.html" class="translate-btn">English</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Carousel -->
+    <main id="home">
+        <div id="impactCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+
+                <!-- Food -->
+                <div class="carousel-item active">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(139, 30, 30, 0.3), rgba(212,175,55,0.25)), 
+                    url('./src/imgs/photorealistic-kid-refugee-camp.jpg') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“ప్రతి నెల 10,000+ భోజనాలు పంపిణీ”</h2>
+                                <p class="lead">ఆకలి లేకుండా ప్రతి కుటుంబానికి ఆశనింపడం మా లక్ష్యం.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Trees -->
+                <div class="carousel-item">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(30,100,40,0.4), rgba(212,175,55,0.25)), 
+                    url('./src/imgs/ANS_India_07-19-23.jpeg') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“12,000 చెట్లు నాటాం”</h2>
+                                <p class="lead">పచ్చటి భూమి – వాతావరణ మార్పులను ఎదుర్కోవడానికి వృక్షార్చన కార్యక్రమాలు.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="carousel-item">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(30,40,100,0.5), rgba(212,175,55,0.25)), 
+                    url('./src/imgs/child_edu.jpg') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“2,500+ పిల్లలకు విద్యా సహాయం”</h2>
+                                <p class="lead">అవకాశాలు లేని విద్యార్థులకు ఉచిత పుస్తకాలు, స్కాలర్‌షిప్‌లు,
+                                    మార్గదర్శకత్వం.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <main id="home" class="">
+
+        <div id="impactCarousel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+            <div class="carousel-inner">
+
+                <!-- Food Distribution -->
+                <div class="carousel-item active">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(139, 30, 30, 0.3), rgba(212,175,55,0.25)), 
+                url('./src/imgs/photorealistic-kid-refugee-camp.jpg') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“ప్రతి నెల 10,000+ భోజనాలు అందజేస్తున్నాం”</h2>
+                                <p class="lead">ఆశకు ఆహారం – ఒక్క కూడా ఆకలితో నిద్రపోకుండా చూసుకుంటాం.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Green Earth -->
+                <div class="carousel-item">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(30,100,40,0.4), rgba(212,175,55,0.25)), 
+                url('./src/imgs/ANS_India_07-19-23.jpeg') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“12,000 మొక్కలు నాటాం”</h2>
+                                <p class="lead">పచ్చటి భూమి – వాతావరణ మార్పులకు వ్యతిరేకంగా వృక్షార్చన కార్యక్రమాలు.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Keep Environment Clean -->
+                <div class="carousel-item">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(20,60,100,0.64), rgba(212,175,55,0.25)), 
+                url('./src/imgs/volunteers-picking-up-plastic-garbage.jpg.webp') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“5 టన్నుల ప్లాస్టిక్ రీసైకిల్ చేయబడింది”</h2>
+                                <p class="lead">పరిసరాలను శుభ్రంగా ఉంచండి – ప్లాస్టిక్ వ్యర్థాలపై అవగాహన & శుభ్రత
+                                    కార్యక్రమాలు.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Clothes Distribution -->
+                <div class="carousel-item">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(139,80,30,0.4), rgba(212,175,55,0.25)), 
+                url('./src/imgs/cloth donation 1.png') center/cover;">
+                        <div class="container text-start text-white">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“2,000+ కుటుంబాలకు దుస్తులు అందజేశాం”</h2>
+                                <p class="lead">పేద కుటుంబాలకు వేడి దుస్తులు & గౌరవం కలిగించే సహాయం.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medication Support -->
+                <div class="carousel-item">
+                    <div class="carousel-slide d-flex align-items-center justify-content-center text-center text-white"
+                        style="background:linear-gradient(rgba(80,20,100,0.4), rgba(212,175,55,0.25)), 
+                url('./src/imgs/stop-Drugs.jpeg') center/cover;">
+                        <div class="container text-start text-white ">
+                            <div class="slide-content mx-auto">
+                                <h2 class="fw-bold">“1,200 మంది రోగులు కోలుకున్నారు”</h2>
+                                <p class="lead">ఔషధ సహాయం – ఆరోగ్య సేవలు & మత్తు పదార్థాలకు వ్యతిరేకంగా అవగాహన
+                                    కార్యక్రమాలు.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#impactCarousel" data-bs-slide="prev"
+                aria-label="Previous slide">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#impactCarousel" data-bs-slide="next"
+                aria-label="Next slide">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+        </div>
+    </main>
+
+    <!-- Project Section Wrapper -->
+    <div class="projects-wrapper">
+
+        <!-- శుభ్రమైన పర్యావరణం: ప్లాస్టిక్ వ్యర్థాలను ఎదుర్కొనండి -->
+        <section id="project-clean-env" class="aid-hero-section" style="background:linear-gradient(rgba(139,80,30,0.4), rgba(212,175,55,0.25)), 
+        url('./src/imgs/plastic-bg.jpeg') center/cover;">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-md-6 aid-content">
+                        <h3 class="display-5 mb-4">శుభ్రమైన పర్యావరణం: ప్లాస్టిక్ వ్యర్థాలను ఎదుర్కొనండి</h3>
+                        <p class="mb-4">
+                            మేము ప్లాస్టిక్ వ్యర్థాలను సేకరించి, రీసైకిల్ చేస్తూ పర్యావరణ పరిరక్షణను ప్రోత్సహిస్తున్నాం.
+                            భవిష్యత్ తరాలకు పరిశుభ్రమైన వీధులు, పచ్చటి సమాజాలు, ఆరోగ్యకరమైన గ్రహాన్ని సృష్టించడం మా
+                            లక్ష్యం.
+                        </p>
+                        <button class="btn btn-aid">మాతో చేరండి</button>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="aid-image shadow-lg">
+                            <img src="https://storage.googleapis.com/a1aa/image/88c973ab-218f-4fa1-1b56-40d43303a4ef.jpg"
+                                alt="ప్లాస్టిక్ వ్యర్థాలను సేకరిస్తున్న వాలంటీర్లు" class="img-fluid rounded" />
+                            <div class="aid-caption">
+                                <p class="mb-2 fw-semibold d-flex align-items-center">
+                                    <svg fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="..." />
+                                    </svg>
+                                    ప్లాస్టిక్ లేని పర్యావరణాలను సృష్టిద్దాం
+                                </p>
+                                <p class="mb-0">Sass Foundation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ఆకలితో ఉన్నవారికి ఆహారం -->
+        <section id="project-food-aid" class="aid-hero-section" style="background:linear-gradient(rgba(139,80,30,0.4), rgba(212,175,55,0.25)),
+        url('./src/imgs/kid-with\ orange.jpeg') center/cover;">
+            <div class="container">
+                <div class="row align-items-center g-5 flex-md-row-reverse">
+                    <div class="col-md-6 aid-content">
+                        <h3 class="display-5 mb-4">ఆకలితో ఉన్నవారికి ఆహారం: ఆకలి నిర్మూలన</h3>
+                        <p class="mb-4">
+                            మేము ఆహారం కోసం ఇబ్బందులు పడుతున్న కుటుంబాలకు, వ్యక్తులకు పోషకాహారం అందిస్తున్నాం.
+                            ఎవరూ ఆకలితో నిద్రపోకుండా చూసుకోవడం మా కర్తవ్యం. మీ సహాయం ఆశను నింపుతుంది.
+                        </p>
+                        <button class="btn btn-aid">మాతో చేరండి</button>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="aid-image shadow-lg">
+                            <img src="./src/imgs/Food-For-Life-G.png" alt="పిల్లలకు ఆహారం అందజేస్తున్న దృశ్యం"
+                                class="img-fluid rounded" />
+                            <div class="aid-caption">
+                                <p class="mb-2 fw-semibold d-flex align-items-center">
+                                    <svg fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="..." />
+                                    </svg>
+                                    ప్రేమతో ఆకలిని జయిద్దాం
+                                </p>
+                                <p class="mb-0">Sass Foundation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- పచ్చటి భూమి: చెట్లు నాటండి -->
+        <section id="project-tree-plantation" class="aid-hero-section" style="background:linear-gradient(rgba(139,80,30,0.4), rgba(212,175,55,0.25)),
+        url('./src/imgs/plant.jpeg') center/cover;">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-md-6 aid-content">
+                        <h3 class="display-5 mb-4">పచ్చటి భూమి: చెట్లు నాటి భవిష్యత్తు నిర్మిద్దాం</h3>
+                        <p class="mb-4">
+                            భారీ స్థాయి వృక్షార్చన కార్యక్రమాల ద్వారా మేము పర్యావరణ సమతౌల్యాన్ని పునరుద్ధరిస్తున్నాం.
+                            ప్రతి చెట్టు భవిష్యత్ తరాలకు ఆరోగ్యకరమైన, సుస్థిరమైన జీవితానికి ఒక అడుగు.
+                        </p>
+                        <button class="btn btn-aid">మాతో చేరండి</button>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="aid-image shadow-lg">
+                            <img src="./src/imgs/ANS_India_07-19-23.jpeg" alt="చెట్లు నాటుతున్న వాలంటీర్లు"
+                                class="img-fluid rounded" />
+                            <div class="aid-caption">
+                                <p class="mb-2 fw-semibold d-flex align-items-center">
+                                    <svg fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="..." />
+                                    </svg>
+                                    పచ్చటి సమాజం కోసం కలిసి పనిచేద్దాం
+                                </p>
+                                <p class="mb-0">Sass Foundation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- వైద్య సహాయం & పునరావాసం -->
+        <section id="project-medical-aid" class="aid-hero-section" style="background:linear-gradient(rgba(139,80,30,0.4), rgba(212,175,55,0.25)),
+        url('./src/imgs/stop-Drugs.jpeg') center/cover;">
+            <div class="container">
+                <div class="row align-items-center g-5 flex-md-row-reverse">
+                    <div class="col-md-6 aid-content">
+                        <h3 class="display-5 mb-4">అందరికీ వైద్య సహాయం & పునరావాసం</h3>
+                        <p class="mb-4">
+                            మాదకద్రవ్యాలకు బానిసైనవారికి, ఆరోగ్య సమస్యలతో బాధపడుతున్నవారికి మేము ఉచిత చికిత్స,
+                            కౌన్సెలింగ్, పునరావాస కార్యక్రమాలను అందిస్తున్నాం. ఇది గౌరవం మరియు కరుణతో కూడిన సేవ.
+                        </p>
+                        <button class="btn btn-aid">మాతో చేరండి</button>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="aid-image shadow-lg">
+                            <img src="./src/imgs/say no to Drugs.jpeg" alt="డాక్టర్ ఒక రోగికి సహాయం చేస్తున్న దృశ్యం"
+                                class="img-fluid rounded" />
+                            <div class="aid-caption">
+                                <p class="mb-2 fw-semibold d-flex align-items-center">
+                                    <svg fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="..." />
+                                    </svg>
+                                    గౌరవంతో మరియు శ్రద్ధతో చికిత్స
+                                </p>
+                                <p class="mb-0">Sass Foundation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- నివాసం లేని వారికి బట్టలు -->
+        <section id="project-clothing-donation" class="aid-hero-section" style="background:linear-gradient(rgba(139,80,30,0.4), rgba(212,175,55,0.25)),
+        url('./src/imgs/plant.jpeg') center/cover;">
+            <div class="container">
+                <div class="row align-items-center g-5">
+                    <div class="col-md-6 aid-content">
+                        <h3 class="display-5 mb-4">నివాసం లేని వారికి బట్టలు: స్నేహం & గౌరవం పంచుకుందాం</h3>
+                        <p class="mb-4">
+                            మా బట్టల పంపిణీ కార్యక్రమం పేదలకు, నిరాశ్రయులకు పరిశుభ్రమైన, అవసరమైన బట్టలను అందిస్తోంది.
+                            ముఖ్యంగా శీతాకాలంలో వారికి సౌకర్యం మరియు గౌరవాన్ని తిరిగి ఇస్తోంది.
+                        </p>
+                        <button class="btn btn-aid">మాతో చేరండి</button>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="aid-image shadow-lg">
+                            <img src="./src/imgs/ANS_India_07-19-23.jpeg" alt="వాలంటీర్లు బట్టలు పంచుతున్న దృశ్యం"
+                                class="img-fluid rounded" />
+                            <div class="aid-caption">
+                                <p class="mb-2 fw-semibold d-flex align-items-center">
+                                    <svg fill="currentColor" viewBox="0 0 24 24">
+                                        <path d="..." />
+                                    </svg>
+                                    వెచ్చని బట్టలు, వెచ్చని హృదయాలు
+                                </p>
+                                <p class="mb-0">Sass Foundation</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- PROJECTS -->
+    <section id="projects" aria-labelledby="projectsLabel">
+        <div class="container">
+            <div class="d-flex justify-content-between align-items-center mb-4">
+                <h2 id="projectsLabel" class="section-title">మా ప్రాజెక్టులు & ప్రభావం</h2>
+                <small class="text-muted">కొలిచే ఫలితాలతో కూడిన స్థిరమైన కార్యక్రమాలు</small>
+            </div>
+
+            <div class="row g-4">
+                <!-- Project 1: Food Distribution -->
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="project-card card h-100">
+                        <img class="card-img-top" src="./src/imgs/photorealistic-kid-refugee-camp.jpg"
+                            alt="ఆహార పంపిణీ">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div class="impact-badge">🍲 ఆహారం</div>
+                                <small class="text-muted">నిరంతరం</small>
+                            </div>
+                            <h4 class="card-title">ఇల్లు లేని వారికి ఆహార పంపిణీ</h4>
+                            <p class="card-text text-muted small">ప్రతిరోజూ పోషకాహారంతో కూడిన భోజనాలు – నిరాశ్రయులు,
+                                వృద్ధాశ్రమాలు, పాఠశాల పిల్లలకు అందజేయడం.</p>
+                            <hr>
+                            <h6 class="mb-1">ప్రభావం</h6>
+                            <p class="small text-muted mb-0">ఇప్పటివరకు 10,000+ భోజనాలు • నెలకు 2,500 మందికి లబ్ధి •
+                                స్థానిక వంటశాలలతో భాగస్వామ్యం</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Green Earth (Plantation) -->
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="project-card card h-100">
+                        <img class="card-img-top" src="./src/imgs/ANS_India_07-19-23.jpeg" alt="చెట్ల నాటడం">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div class="impact-badge">🌱 పచ్చదనం</div>
+                                <small class="text-muted">ప్రణాళికాబద్ధం & కొనసాగుతోంది</small>
+                            </div>
+                            <h4 class="card-title">పచ్చటి భూమి (చెట్ల నాటడం)</h4>
+                            <p class="card-text text-muted small">స్కూళ్లు, స్థానిక సమాజాలతో కలిసి దీర్ఘకాల వృక్షార్చన
+                                కార్యక్రమాలు.</p>
+                            <hr>
+                            <h6 class="mb-1">ప్రభావం</h6>
+                            <p class="small text-muted mb-0">12,000 మొక్కలు నాటాం • 1 సంవత్సరం తర్వాత 85% జీవించాయి •
+                                సూక్ష్మ వాతావరణ లాభాలు నమోదు</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Keep Environment Clean -->
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="project-card card h-100">
+                        <img class="card-img-top" src="./src/imgs/volunteers-picking-up-plastic-garbage.jpg.webp"
+                            alt="పరిశుభ్రత">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div class="impact-badge">♻️ పరిశుభ్రత</div>
+                                <small class="text-muted">సజీవంగా</small>
+                            </div>
+                            <h4 class="card-title">పర్యావరణం శుభ్రంగా ఉంచండి</h4>
+                            <p class="card-text text-muted small">ప్లాస్టిక్ సేకరణ కార్యక్రమాలు, వర్గీకరణ శిక్షణలు,
+                                రీసైక్లింగ్ భాగస్వామ్యాలు.</p>
+                            <hr>
+                            <h6 class="mb-1">ప్రభావం</h6>
+                            <p class="small text-muted mb-0">5+ టన్నుల ప్లాస్టిక్ సేకరించాం • కమ్యూనిటీ వర్క్‌షాప్‌లు •
+                                స్థానిక రీసైక్లింగ్ కేంద్రాలు స్థాపించాం</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Cloth Distribution -->
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="project-card card h-100">
+                        <img class="card-img-top" src="./src/imgs/cloth donation 1.png" alt="దుస్తుల పంపిణీ">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div class="impact-badge">👕 దుస్తులు</div>
+                                <small class="text-muted">ఋతువారీ</small>
+                            </div>
+                            <h4 class="card-title">ఆశ నింపే దుస్తులు – గౌరవాన్ని పునరుద్ధరించే సేవ</h4>
+                            <p class="card-text text-muted small">చలికాలంలో మరియు ప్రత్యేక అవసరాల సందర్భాల్లో ఉచిత
+                                దుస్తుల పంపిణీ – గౌరవం & ఉష్ణం కలిగించేందుకు.</p>
+                            <hr>
+                            <h6 class="mb-1">ప్రభావం</h6>
+                            <p class="small text-muted mb-0">2,000+ కుటుంబాలకు మద్దతు • కమ్యూనిటీ విరాళ కేంద్రాలు •
+                                హైజీన్ కిట్లు పంపిణీ</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5: Medication Support -->
+                <div class="col-12 col-md-6 col-lg-4 ">
+                    <div class="project-card card h-100">
+                        <img class="card-img-top" src="./src/imgs/man-overdosed-with-medicine.jpg" alt="ఔషధ సహాయం">
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between align-items-start mb-2">
+                                <div class="impact-badge">💊 ఆరోగ్యం</div>
+                                <small class="text-muted">నిరంతరం</small>
+                            </div>
+                            <h5 class="card-title">ఔషధం & పునరావాస సహాయం</h5>
+                            <p class="card-text text-muted small">“ఆరోగ్య మార్గం ద్వారా ఆశ – మత్తు పదార్థాల నుండి
+                                బయటపడేందుకు ఔషధ సహాయం.”</p>
+                            <hr>
+                            <h6 class="mb-1">ప్రభావం</h6>
+                            <p class="small text-muted mb-0">1,200 రోగులకు మద్దతు • 40% మెరుగుదల • రిహాబ్ సిఫార్సులు &
+                                ఫాలోఅప్‌లు</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Donate -->
+    <section id="donate" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2 class="fw-bold mb-3">మీ సహాయం విలువైనది</h2>
+            <p>మీ చిన్న సహాయం పెద్ద మార్పు తేగలదు. సమాజానికి మీరు చేసే దానం అనేక జీవితాలను మార్చగలదు.</p>
+            <a href="#" class="btn btn-danger px-4 py-2 mt-3">ఇప్పుడే దానం చేయండి</a>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold mb-4">మాతో సంప్రదించండి</h2>
+            <div class="row justify-content-center">
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">పేరు</label>
+                            <input type="text" class="form-control" placeholder="మీ పేరు">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">ఇమెయిల్</label>
+                            <input type="email" class="form-control" placeholder="మీ ఇమెయిల్">
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label">సందేశం</label>
+                            <textarea class="form-control" rows="4" placeholder="మీ సందేశం"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">పంపండి</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-1">© 2025 SASS ఫౌండేషన్ & ట్రస్ట్. అన్ని హక్కులుสง్రక్షించబడ్డాయి.</p>
+            <small>డిజైన్ & డెవలప్‌మెంట్: Vidhuras Soft Technologies</small>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
